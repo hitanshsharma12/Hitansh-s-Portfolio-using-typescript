@@ -1,6 +1,6 @@
 export default function Contact() {
     return (
-        <section className="py-20 bg-gray-50">
+        <section className="py-20 bg-gray-50  dark:bg-gray-900">
             <div className="max-w-2xl mx-auto px-6">
 <h2 className="text-2xl font-bold mb-6 text-center">Get In Touch</h2>
   <div className="flex flex-col gap-4">
