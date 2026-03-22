@@ -69,9 +69,10 @@ export default function Resume() {
             <div className="flex flex-wrap gap-4 mb-6">
               {frontendTechs.map(({ Icon, name, color }) => (
                 <div key={name} className="relative group">
-                  <Icon 
-                    className={`text-5xl ${color} cursor-pointer hover:scale-125 transition-transform duration-300`}
-                  />
+                  {(Icon as any)({ 
+                    className: `text-5xl ${color} cursor-pointer hover:scale-125 transition-transform duration-300`,
+                    size: 40
+                  })}
                   <span className="absolute -bottom-10 left-1/2 -translate-x-1/2 px-3 py-1.5 bg-gray-900 dark:bg-gray-700 text-white text-xs rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible group-hover:-translate-y-1 transition-all duration-300 whitespace-nowrap pointer-events-none shadow-lg">
                     {name}
                     <span className="absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-gray-900 dark:bg-gray-700 rotate-45"></span>
@@ -87,9 +88,10 @@ export default function Resume() {
             <div className="flex flex-wrap gap-4 mb-6">
               {backendTechs.map(({ Icon, name, color }) => (
                 <div key={name} className="relative group">
-                  <Icon 
-                    className={`text-5xl ${color} cursor-pointer hover:scale-125 transition-transform duration-300`}
-                  />
+                  {(Icon as any)({ 
+                    className: `text-5xl ${color} cursor-pointer hover:scale-125 transition-transform duration-300`,
+                    size: 40
+                  })}
                   <span className="absolute -bottom-10 left-1/2 -translate-x-1/2 px-3 py-1.5 bg-gray-900 dark:bg-gray-700 text-white text-xs rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible group-hover:-translate-y-1 transition-all duration-300 whitespace-nowrap pointer-events-none shadow-lg">
                     {name}
                     <span className="absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-gray-900 dark:bg-gray-700 rotate-45"></span>
@@ -105,9 +107,10 @@ export default function Resume() {
             <div className="flex flex-wrap gap-4">
               {devOpsTechs.map(({ Icon, name, color }) => (
                 <div key={name} className="relative group">
-                  <Icon 
-                    className={`text-5xl ${color} cursor-pointer hover:scale-125 transition-transform duration-300`}
-                  />
+                  {(Icon as any)({ 
+                    className: `text-5xl ${color} cursor-pointer hover:scale-125 transition-transform duration-300`,
+                    size: 40
+                  })}
                   <span className="absolute -bottom-10 left-1/2 -translate-x-1/2 px-3 py-1.5 bg-gray-900 dark:bg-gray-700 text-white text-xs rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible group-hover:-translate-y-1 transition-all duration-300 whitespace-nowrap pointer-events-none shadow-lg">
                     {name}
                     <span className="absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-gray-900 dark:bg-gray-700 rotate-45"></span>
